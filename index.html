@@ -1,0 +1,1271 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Catálogo de Confecciones Fuentes: uniformes, ropa industrial y equipo de seguridad. Arma tu cotización y envíala en un solo mensaje." />
+    <link rel="icon" href="data:," />
+    <title>Catálogo · Confecciones Fuentes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --red: #c8102e;
+        --red-dark: #9c0c24;
+        --ink: #23262b;
+        --ink-soft: #4a4f57;
+        --paper: #ffffff;
+        --bg: #f4f4f2;
+        --card: #ffffff;
+        --line: #e2e0dc;
+        --field: #ffffff;
+        --green: #1faa55;
+        --green-dark: #178a44;
+        --shadow: 0 2px 10px rgba(20, 20, 25, 0.08);
+        --radius: 14px;
+        color-scheme: light;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --red: #e8364f;
+          --red-dark: #c8102e;
+          --ink: #f0efec;
+          --ink-soft: #b9bcc2;
+          --paper: #17181b;
+          --bg: #101114;
+          --card: #1c1d21;
+          --line: #33353b;
+          --field: #232428;
+          --shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+          color-scheme: dark;
+        }
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        font-size: 17px;
+        line-height: 1.45;
+        padding-bottom: calc(92px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      button, select, input, textarea { font: inherit; }
+      button, [role="button"], select, input:not([type="checkbox"], [type="radio"]) { min-height: 44px; }
+      img { display: block; max-width: 100%; }
+
+      /* ---------- Encabezado fijo ---------- */
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: var(--paper);
+        border-bottom: 3px solid var(--red);
+        box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+      }
+      .site-header .inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 8px 16px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .site-header img { height: 52px; width: auto; }
+      .site-header .brand-name {
+        font-family: "Barlow Condensed", sans-serif;
+        font-weight: 700;
+        font-size: 1.45rem;
+        letter-spacing: 0.02em;
+        line-height: 1.05;
+        text-transform: uppercase;
+      }
+      .site-header .brand-tag {
+        font-size: 0.82rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--red);
+      }
+      .site-header .head-quote {
+        margin-left: auto;
+        background: var(--ink);
+        color: #fff;
+        border: 0;
+        border-radius: 999px;
+        padding: 10px 18px;
+        font-weight: 700;
+        cursor: pointer;
+        white-space: nowrap;
+      }
+      @media (prefers-color-scheme: dark) { .site-header .head-quote { background: var(--red); } }
+      .site-header .brand-text { min-width: 0; }
+      @media (max-width: 600px) {
+        .site-header .inner { gap: 8px; padding: 7px 12px; }
+        .site-header img { height: 40px; }
+        .site-header .brand-name { font-size: 1.05rem; line-height: 1; }
+        .site-header .brand-tag { font-size: 0.66rem; letter-spacing: 0.08em; }
+        .site-header .head-quote { padding: 9px 12px; font-size: 0.92rem; flex: none; }
+        .site-header .head-quote .count { padding: 1px 7px; margin-left: 4px; }
+      }
+      .site-header .head-quote .count {
+        background: var(--red);
+        color: #fff;
+        border-radius: 999px;
+        padding: 1px 9px;
+        margin-left: 6px;
+        font-size: 0.9em;
+      }
+      @media (prefers-color-scheme: dark) { .site-header .head-quote .count { background: #fff; color: var(--red-dark); } }
+
+      main { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+      /* ---------- Portada ---------- */
+      .hero {
+        text-align: center;
+        padding: 34px 12px 10px;
+      }
+      .hero img { height: 110px; width: auto; margin: 0 auto 10px; }
+      .hero h1 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: clamp(2.1rem, 7vw, 3.2rem);
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+        margin: 0 0 4px;
+        line-height: 1.02;
+      }
+      .hero .hero-tag {
+        color: var(--red);
+        font-weight: 700;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        margin: 0 0 14px;
+      }
+      .hero .hero-lead {
+        font-size: clamp(1.25rem, 4.6vw, 1.7rem);
+        font-weight: 600;
+        margin: 0 auto 8px;
+        max-width: 620px;
+      }
+      .hero .hero-sub { color: var(--ink-soft); margin: 0 auto 20px; max-width: 520px; font-size: 1.05rem; }
+      .btn-hero {
+        display: inline-block;
+        background: var(--red);
+        color: #fff;
+        border: 0;
+        border-radius: 10px;
+        padding: 15px 42px;
+        font-size: 1.15rem;
+        font-weight: 700;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .btn-hero:active { background: var(--red-dark); }
+
+      /* ---------- Navegación de categorías ---------- */
+      .cat-nav {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 18px 0 4px;
+      }
+      .cat-nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 40px;
+        padding: 8px 18px;
+        border: 1.5px solid var(--ink);
+        border-radius: 999px;
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.98rem;
+        background: var(--paper);
+      }
+
+      /* ---------- Secciones ---------- */
+      section { padding-top: 30px; }
+      .sec-head {
+        display: flex;
+        align-items: baseline;
+        gap: 12px;
+        border-bottom: 3px solid var(--ink);
+        padding-bottom: 6px;
+        margin-bottom: 18px;
+      }
+      .sec-head h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.9rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.03em;
+        margin: 0;
+      }
+      .sec-head .sec-rule { flex: 1; height: 3px; background: var(--red); align-self: center; }
+      .sec-intro { color: var(--ink-soft); margin: -6px 0 18px; max-width: 640px; }
+
+      /* ---------- Tarjetas de producto ---------- */
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      @media (min-width: 620px) { .grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 980px) { .grid { grid-template-columns: 1fr 1fr 1fr; } }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+      }
+      .photo { position: relative; background: #ececea; }
+      .photo img { width: 100%; aspect-ratio: 3 / 3.4; object-fit: cover; cursor: pointer; }
+      .photo img.wide { aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
+      .view-toggle {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 10px;
+        display: flex;
+        background: rgba(20, 20, 24, 0.78);
+        border-radius: 999px;
+        padding: 3px;
+        gap: 3px;
+      }
+      .view-toggle button {
+        border: 0;
+        background: transparent;
+        color: #d7d7d7;
+        border-radius: 999px;
+        padding: 6px 18px;
+        min-height: 38px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        cursor: pointer;
+      }
+      .view-toggle button.active { background: #fff; color: #17181b; }
+      .view-label {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        background: rgba(20,20,24,0.78);
+        color: #fff;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 4px 10px;
+        border-radius: 6px;
+      }
+      .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+      .card-body h3 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.45rem;
+        font-weight: 700;
+        line-height: 1.1;
+        margin: 0;
+      }
+      .color-line { margin: 0; font-size: 0.98rem; color: var(--ink-soft); }
+      .color-line strong { color: var(--ink); }
+      .desc { margin: 0; color: var(--ink-soft); font-size: 1rem; }
+      .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 110px;
+        gap: 10px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+      .form-grid.full { grid-template-columns: 1fr 110px; }
+      .field label {
+        display: block;
+        font-size: 0.85rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+        margin-bottom: 4px;
+      }
+      .field input, .field select, .field textarea {
+        width: 100%;
+        border: 1.5px solid var(--line);
+        border-radius: 9px;
+        background: var(--field);
+        color: var(--ink);
+        padding: 10px 12px;
+        min-height: 48px;
+      }
+      .field input:focus, .field select:focus, .field textarea:focus {
+        outline: 2px solid var(--red);
+        outline-offset: 0;
+        border-color: var(--red);
+      }
+      .btn-add {
+        margin-top: 12px;
+        width: 100%;
+        background: var(--red);
+        color: #fff;
+        border: 0;
+        border-radius: 10px;
+        padding: 14px 16px;
+        font-size: 1.08rem;
+        font-weight: 700;
+        cursor: pointer;
+        min-height: 52px;
+      }
+      .btn-add:active { background: var(--red-dark); }
+      .btn-add.added { background: var(--green); }
+
+      /* ---------- Servicios ---------- */
+      .service-card {
+        background: var(--ink);
+        color: #f4f3f0;
+        border-radius: var(--radius);
+        padding: 26px 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        box-shadow: var(--shadow);
+      }
+      @media (prefers-color-scheme: dark) { .service-card { background: #26272c; } }
+      .service-card h3 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.8rem;
+        margin: 0;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+        line-height: 1.05;
+      }
+      .service-card p { margin: 0; color: #cfcdc8; max-width: 640px; }
+      .service-card .btn-add { max-width: 340px; background: var(--red); }
+      .service-card .stitched {
+        display: inline-block;
+        border: 2px dashed rgba(255,255,255,0.45);
+        border-radius: 8px;
+        padding: 3px 12px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-size: 0.82rem;
+        color: #fff;
+        align-self: flex-start;
+      }
+
+      /* ---------- También manejamos ---------- */
+      .mini-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      @media (min-width: 760px) { .mini-grid { grid-template-columns: repeat(3, 1fr); } }
+      .mini {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 16px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+      }
+      .mini svg { width: 58px; height: 58px; }
+      .mini h3 { margin: 0; font-size: 1.12rem; font-weight: 700; }
+      .mini .mini-row { display: flex; gap: 8px; align-items: stretch; width: 100%; margin-top: 6px; }
+      .mini .mini-row input {
+        width: 54px;
+        flex: none;
+        border: 1.5px solid var(--line);
+        border-radius: 9px;
+        background: var(--field);
+        color: var(--ink);
+        padding: 8px;
+        text-align: center;
+        min-height: 48px;
+      }
+      .mini .mini-row .btn-add { margin-top: 0; flex: 1; min-width: 0; font-size: 0.92rem; line-height: 1.15; padding: 10px 6px; min-height: 48px; }
+
+      /* ---------- Contacto ---------- */
+      .contact-box {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-top: 4px solid var(--red);
+        border-radius: var(--radius);
+        padding: 24px 22px;
+        box-shadow: var(--shadow);
+        text-align: center;
+      }
+      .contact-box h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.8rem;
+        text-transform: uppercase;
+        margin: 0 0 8px;
+      }
+      .contact-box p { margin: 4px 0; color: var(--ink-soft); }
+      .contact-box a { color: var(--red); font-weight: 700; font-size: 1.15rem; text-decoration: none; word-break: break-all; }
+      .contact-box a.site { color: var(--ink); }
+
+      footer {
+        text-align: center;
+        color: var(--ink-soft);
+        padding: 34px 16px 10px;
+        font-size: 0.95rem;
+      }
+
+      /* ---------- Barra inferior fija ---------- */
+      .quote-bar {
+        position: fixed;
+        left: 0; right: 0; bottom: 0;
+        z-index: 50;
+        padding: 10px 14px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        background: linear-gradient(to top, var(--bg) 78%, transparent);
+      }
+      .quote-bar button {
+        display: block;
+        width: 100%;
+        max-width: 560px;
+        margin: 0 auto;
+        background: var(--ink);
+        color: #fff;
+        border: 0;
+        border-radius: 12px;
+        padding: 16px;
+        font-size: 1.15rem;
+        font-weight: 700;
+        cursor: pointer;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.28);
+        min-height: 56px;
+      }
+      @media (prefers-color-scheme: dark) { .quote-bar button { background: var(--red); } }
+      .quote-bar button .count {
+        background: var(--red);
+        border-radius: 999px;
+        padding: 1px 11px;
+        margin-left: 6px;
+      }
+      @media (prefers-color-scheme: dark) { .quote-bar button .count { background: #fff; color: var(--red-dark); } }
+      .quote-bar button.pulse { animation: pulse 0.45s ease; }
+      @keyframes pulse { 0% { transform: scale(1); } 40% { transform: scale(1.04); } 100% { transform: scale(1); } }
+      @media (prefers-reduced-motion: reduce) { .quote-bar button.pulse { animation: none; } html { scroll-behavior: auto; } }
+
+      /* ---------- Panel de cotización ---------- */
+      .overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 60;
+        background: rgba(10, 10, 12, 0.55);
+        display: none;
+      }
+      .overlay.open { display: block; }
+      .sheet {
+        position: absolute;
+        left: 0; right: 0; bottom: 0;
+        max-height: 92dvh;
+        background: var(--paper);
+        color: var(--ink);
+        border-radius: 18px 18px 0 0;
+        overflow-y: auto;
+        padding: 18px 18px calc(20px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+      }
+      @media (min-width: 700px) {
+        .sheet { left: 50%; right: auto; transform: translateX(-50%); width: 620px; }
+      }
+      .sheet-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 6px;
+      }
+      .sheet-head h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 1.7rem;
+        text-transform: uppercase;
+        margin: 0;
+      }
+      .btn-close {
+        border: 1.5px solid var(--line);
+        background: var(--field);
+        color: var(--ink);
+        border-radius: 999px;
+        width: 44px; height: 44px;
+        font-size: 1.25rem;
+        cursor: pointer;
+        flex: none;
+      }
+      .empty-note { color: var(--ink-soft); text-align: center; padding: 22px 8px; }
+      .line-item {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 12px 14px;
+        margin-bottom: 10px;
+        background: var(--card);
+      }
+      .line-item .li-main { flex: 1; }
+      .line-item .li-name { font-weight: 700; }
+      .line-item .li-meta { color: var(--ink-soft); font-size: 0.95rem; }
+      .btn-remove {
+        border: 0;
+        background: transparent;
+        color: var(--red);
+        font-weight: 700;
+        cursor: pointer;
+        padding: 8px 6px;
+        min-height: 40px;
+        flex: none;
+      }
+      .sheet .field { margin-bottom: 12px; }
+      .sheet .field textarea { min-height: 74px; resize: vertical; }
+      .btn-whatsapp {
+        width: 100%;
+        background: var(--green);
+        color: #fff;
+        border: 0;
+        border-radius: 12px;
+        padding: 16px;
+        font-size: 1.15rem;
+        font-weight: 700;
+        cursor: pointer;
+        min-height: 58px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 6px;
+      }
+      .btn-whatsapp:active { background: var(--green-dark); }
+      .btn-whatsapp svg { width: 24px; height: 24px; flex: none; }
+      .ready-box {
+        display: none;
+        margin-top: 16px;
+        border: 2px solid var(--green);
+        border-radius: 12px;
+        padding: 16px;
+        background: var(--card);
+      }
+      .ready-box.show { display: block; }
+      .ready-box h3 { margin: 0 0 8px; font-size: 1.2rem; }
+      .ready-box textarea {
+        width: 100%;
+        min-height: 170px;
+        border: 1.5px solid var(--line);
+        border-radius: 9px;
+        background: var(--field);
+        color: var(--ink);
+        padding: 12px;
+        font-size: 0.98rem;
+        resize: vertical;
+      }
+      .ready-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+      .ready-actions button, .ready-actions a {
+        flex: 1 1 150px;
+        text-align: center;
+        border-radius: 10px;
+        padding: 13px 10px;
+        font-weight: 700;
+        font-size: 1rem;
+        min-height: 50px;
+        cursor: pointer;
+        text-decoration: none;
+      }
+      .btn-copy { background: var(--ink); color: #fff; border: 0; }
+      .btn-mail { background: var(--paper); color: var(--ink); border: 2px solid var(--ink); display: inline-flex; align-items: center; justify-content: center; }
+
+      /* ---------- Aviso de agregado ---------- */
+      .toast {
+        position: fixed;
+        left: 50%;
+        transform: translate(-50%, 20px);
+        bottom: calc(96px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        z-index: 70;
+        background: var(--green);
+        color: #fff;
+        font-weight: 700;
+        padding: 12px 22px;
+        border-radius: 999px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.25s ease, transform 0.25s ease;
+        max-width: calc(100vw - 32px);
+        text-align: center;
+      }
+      .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="inner">
+        <img src="assets/logo_fuentes.png" alt="Logotipo de Confecciones Fuentes" />
+        <div class="brand-text">
+          <div class="brand-name">Confecciones Fuentes</div>
+          <div class="brand-tag">Ropa y calzado industrial</div>
+        </div>
+        <button class="head-quote" id="headQuoteBtn" type="button">Mi cotización<span class="count" id="headCount">0</span></button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Portada -->
+      <div class="hero">
+        <img src="assets/logo_fuentes.png" alt="Logotipo de Confecciones Fuentes" />
+        <h1>Confecciones Fuentes</h1>
+        <p class="hero-tag">Ropa y calzado industrial</p>
+        <p class="hero-lead">Uniformes y ropa industrial para tu empresa</p>
+        <p class="hero-sub">Arma tu cotización y envíala en un solo mensaje.</p>
+        <a class="btn-hero" href="#uniformes">Ver productos</a>
+      </div>
+
+      <nav class="cat-nav" aria-label="Categorías del catálogo">
+        <a href="#uniformes">Uniformes</a>
+        <a href="#seguridad">Seguridad</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#tambien">También manejamos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <!-- UNIFORMES -->
+      <section id="uniformes">
+        <div class="sec-head"><h2>Uniformes</h2><div class="sec-rule"></div></div>
+        <div class="grid">
+
+          <article class="card" data-product="Bata de laboratorio manga larga">
+            <div class="photo">
+              <img src="assets/bata_frente.jpg" alt="Bata de laboratorio manga larga blanca, vista de frente" data-front="assets/bata_frente.jpg" data-back="assets/bata_espalda.jpg" data-alt-front="Bata de laboratorio manga larga blanca, vista de frente" data-alt-back="Bata de laboratorio manga larga blanca, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Bata de laboratorio manga larga</h3>
+              <p class="color-line">Color: <strong>Blanco</strong></p>
+              <p class="desc">Bata manga larga en color blanco, de corte cómodo, con bolsas frontales amplias. Ideal para laboratorios, clínicas, escuelas y áreas de alimentos.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-bata">Talla</label><input id="talla-bata" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-bata">Cantidad</label><input id="cant-bata" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Blanco">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Camisa de vestir manga larga">
+            <div class="photo">
+              <img src="assets/camisa_vestir_frente.jpg" alt="Camisa de vestir manga larga azul cielo, vista de frente" data-front="assets/camisa_vestir_frente.jpg" data-back="assets/camisa_vestir_espalda.jpg" data-alt-front="Camisa de vestir manga larga azul cielo, vista de frente" data-alt-back="Camisa de vestir manga larga azul cielo, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Camisa de vestir manga larga</h3>
+              <p class="color-line">Color: <strong>Azul cielo</strong></p>
+              <p class="desc">Camisa de vestir manga larga para dama y caballero, con cuello de botones y bolsa de pecho. La presentación formal que tu personal de oficina y administrativo necesita.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-vestir">Talla</label><input id="talla-vestir" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-vestir">Cantidad</label><input id="cant-vestir" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Azul cielo">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Camisa de trabajo manga larga">
+            <div class="photo">
+              <img src="assets/camisa_trabajo_frente.jpg" alt="Camisa de trabajo manga larga color caqui, vista de frente" data-front="assets/camisa_trabajo_frente.jpg" data-back="assets/camisa_trabajo_espalda.jpg" data-alt-front="Camisa de trabajo manga larga color caqui, vista de frente" data-alt-back="Camisa de trabajo manga larga color caqui, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Camisa de trabajo manga larga</h3>
+              <p class="color-line">Color: <strong>Caqui</strong></p>
+              <p class="desc">Camisa de trabajo manga larga con dos bolsas de pecho, hecha para el uso diario en taller, almacén y campo.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-trabajo">Talla</label><input id="talla-trabajo" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-trabajo">Cantidad</label><input id="cant-trabajo" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Caqui">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Overol industrial" id="card-overol">
+            <div class="photo">
+              <img src="assets/overol_marino_frente.jpg" alt="Overol industrial azul marino, vista de frente" data-front="assets/overol_marino_frente.jpg" data-back="assets/overol_marino_espalda.jpg" data-alt-front="Overol industrial azul marino, vista de frente" data-alt-back="Overol industrial azul marino, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Overol industrial</h3>
+              <div class="field">
+                <label for="color-overol">Color</label>
+                <select id="color-overol" class="f-color-select">
+                  <option value="Azul marino" selected>Azul marino</option>
+                  <option value="Naranja">Naranja</option>
+                </select>
+              </div>
+              <p class="desc">Overol industrial de una pieza con cierre frontal, bolsa de pecho y cintura con elástico en la espalda. Protección completa para mantenimiento, industria y campo.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-overol">Talla</label><input id="talla-overol" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-overol">Cantidad</label><input id="cant-overol" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color-select="color-overol">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Pantalón de trabajo">
+            <div class="photo">
+              <img src="assets/pantalon_frente.jpg" alt="Pantalón de trabajo azul rey, vista de frente" data-front="assets/pantalon_frente.jpg" data-back="assets/pantalon_espalda.jpg" data-alt-front="Pantalón de trabajo azul rey, vista de frente" data-alt-back="Pantalón de trabajo azul rey, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Pantalón de trabajo</h3>
+              <p class="color-line">Color: <strong>Azul rey</strong></p>
+              <p class="desc">Pantalón de trabajo de corte recto, con bolsas delanteras y traseras, listo para la jornada diaria.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-pantalon">Talla</label><input id="talla-pantalon" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-pantalon">Cantidad</label><input id="cant-pantalon" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Azul rey">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Pantalón de mezclilla">
+            <div class="photo">
+              <img src="assets/mezclilla_frente.jpg" alt="Pantalón de mezclilla azul, vista de frente" data-front="assets/mezclilla_frente.jpg" data-back="assets/mezclilla_espalda.jpg" data-alt-front="Pantalón de mezclilla azul, vista de frente" data-alt-back="Pantalón de mezclilla azul, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Pantalón de mezclilla</h3>
+              <p class="color-line">Color: <strong>Azul</strong></p>
+              <p class="desc">Pantalón de mezclilla azul de corte clásico, cinco bolsas, resistente para el trabajo y el uso diario.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-mezclilla">Talla</label><input id="talla-mezclilla" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-mezclilla">Cantidad</label><input id="cant-mezclilla" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Azul">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Playera cuello redondo">
+            <div class="photo">
+              <img src="assets/playera_frente.jpg" alt="Playera cuello redondo azul marino, vista de frente" data-front="assets/playera_frente.jpg" data-back="assets/playera_espalda.jpg" data-alt-front="Playera cuello redondo azul marino, vista de frente" data-alt-back="Playera cuello redondo azul marino, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Playera cuello redondo</h3>
+              <p class="color-line">Color: <strong>Azul marino</strong></p>
+              <p class="desc">Playera de cuello redondo, 100% algodón, modelo para dama y caballero. Básica para uniformar a todo tu equipo.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-playera">Talla</label><input id="talla-playera" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-playera">Cantidad</label><input id="cant-playera" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Azul marino">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Playera tipo polo">
+            <div class="photo">
+              <img src="assets/polo_frente.jpg" alt="Playera tipo polo blanca, vista de frente" data-front="assets/polo_frente.jpg" data-back="assets/polo_espalda.jpg" data-alt-front="Playera tipo polo blanca, vista de frente" data-alt-back="Playera tipo polo blanca, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Playera tipo polo</h3>
+              <p class="color-line">Color: <strong>Blanco</strong> (y gama de colores)</p>
+              <p class="desc">Playera tipo polo de piqué, 100% algodón, con cuello tejido y tres botones. En blanco y gama de colores.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-polo">Talla</label><input id="talla-polo" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-polo">Cantidad</label><input id="cant-polo" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Blanco">Agregar a la cotización</button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- SEGURIDAD -->
+      <section id="seguridad">
+        <div class="sec-head"><h2>Seguridad</h2><div class="sec-rule"></div></div>
+        <div class="grid">
+
+          <article class="card" data-product="Chaleco de seguridad">
+            <div class="photo">
+              <img src="assets/chaleco_frente.jpg" alt="Chaleco de seguridad naranja de alta visibilidad, vista de frente" data-front="assets/chaleco_frente.jpg" data-back="assets/chaleco_espalda.jpg" data-alt-front="Chaleco de seguridad naranja de alta visibilidad, vista de frente" data-alt-back="Chaleco de seguridad naranja de alta visibilidad, vista de espalda" />
+              <span class="view-label">Frente</span>
+              <div class="view-toggle">
+                <button type="button" class="active" data-view="front">Frente</button>
+                <button type="button" data-view="back">Espalda</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3>Chaleco de seguridad</h3>
+              <p class="color-line">Color: <strong>Naranja</strong></p>
+              <p class="desc">Chaleco de seguridad naranja de alta visibilidad con cintas reflejantes y múltiples bolsas con cierre. Para obra, almacén y trabajo en la vía pública.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-chaleco">Talla</label><input id="talla-chaleco" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-chaleco">Cantidad</label><input id="cant-chaleco" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add" data-color="Naranja">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Lentes de seguridad 3M Solus Serie 1000">
+            <div class="photo">
+              <img class="wide" src="assets/lentes.jpg" alt="Lentes de seguridad 3M Solus Serie 1000" />
+            </div>
+            <div class="card-body">
+              <h3>Lentes de seguridad 3M Solus Serie 1000</h3>
+              <p class="desc">Lentes de seguridad 3M™ Solus™ Serie 1000 con recubrimiento antiempaño: visión clara durante toda la jornada.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-lentes">Talla</label><input id="talla-lentes" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-lentes">Cantidad</label><input id="cant-lentes" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </article>
+
+          <article class="card" data-product="Guantes anticorte nivel B">
+            <div class="photo">
+              <img src="assets/guantes.jpg" alt="Guantes anticorte nivel B con palma recubierta" />
+            </div>
+            <div class="card-body">
+              <h3>Guantes anticorte nivel B</h3>
+              <p class="desc">Guantes anticorte con nivel de protección B y palma recubierta, para un agarre firme y seguro.</p>
+              <div class="form-grid">
+                <div class="field"><label for="talla-guantes">Talla</label><input id="talla-guantes" class="f-talla" type="text" autocomplete="off" /></div>
+                <div class="field"><label for="cant-guantes">Cantidad</label><input id="cant-guantes" class="f-qty" type="number" min="1" step="1" value="1" inputmode="numeric" /></div>
+              </div>
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- SERVICIOS -->
+      <section id="servicios">
+        <div class="sec-head"><h2>Servicios</h2><div class="sec-rule"></div></div>
+        <div class="service-card">
+          <span class="stitched">Servicio</span>
+          <h3>Bordado y personalización de uniformes</h3>
+          <p>Contamos con servicio de bordado y personalización de uniformes: por pieza, también urgentes, en cualquier tipo de material. Ponle el logotipo de tu empresa a cada prenda.</p>
+          <button type="button" class="btn-add" id="btnServicio">Cotizar personalización</button>
+        </div>
+      </section>
+
+      <!-- TAMBIÉN MANEJAMOS -->
+      <section id="tambien">
+        <div class="sec-head"><h2>También manejamos</h2><div class="sec-rule"></div></div>
+        <p class="sec-intro">También manejamos equipo para complementar tu pedido. Pregunta por el que necesites.</p>
+        <div class="mini-grid">
+
+          <div class="mini" data-product="Tapetes">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="6" y="18" width="52" height="34" rx="3" fill="#c8102e"/><rect x="6" y="26" width="52" height="4" fill="#23262b" opacity="0.35"/><rect x="6" y="36" width="52" height="4" fill="#23262b" opacity="0.35"/><rect x="6" y="46" width="52" height="4" fill="#23262b" opacity="0.35"/><path d="M14 18v-4a4 4 0 0 1 4-4h28a4 4 0 0 1 4 4v4" stroke="#23262b" stroke-width="3"/></svg>
+            <h3>Tapetes</h3>
+            <div class="mini-row">
+              <input type="number" class="f-qty" min="1" step="1" value="1" inputmode="numeric" aria-label="Cantidad de Tapetes" />
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </div>
+
+          <div class="mini" data-product="Tapones para oídos">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M20 8c5 0 8 4 8 9v6c0 3-1 5-3 7v14a5 5 0 0 1-10 0V30c-2-2-3-4-3-7v-6c0-5 3-9 8-9Z" fill="#c8102e"/><path d="M44 8c5 0 8 4 8 9v6c0 3-1 5-3 7v14a5 5 0 0 1-10 0V30c-2-2-3-4-3-7v-6c0-5 3-9 8-9Z" fill="#23262b"/><path d="M20 52c4 4 8 6 12 6s8-2 12-6" stroke="#c8102e" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Tapones para oídos</h3>
+            <div class="mini-row">
+              <input type="number" class="f-qty" min="1" step="1" value="1" inputmode="numeric" aria-label="Cantidad de Tapones para oídos" />
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </div>
+
+          <div class="mini" data-product="Fajas">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M10 16h44v30a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V16Z" fill="#23262b"/><rect x="10" y="27" width="44" height="6" fill="#c8102e"/><rect x="26" y="22" width="12" height="20" rx="2" fill="#f4f4f2"/><rect x="29" y="27" width="6" height="6" fill="#23262b"/></svg>
+            <h3>Fajas</h3>
+            <div class="mini-row">
+              <input type="number" class="f-qty" min="1" step="1" value="1" inputmode="numeric" aria-label="Cantidad de Fajas" />
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </div>
+
+          <div class="mini" data-product="Cascos">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M12 42a20 20 0 0 1 16-19.6V16a4 4 0 0 1 8 0v6.4A20 20 0 0 1 52 42H12Z" fill="#c8102e"/><rect x="6" y="42" width="52" height="7" rx="3" fill="#23262b"/><rect x="29" y="23" width="6" height="19" fill="#23262b" opacity="0.3"/></svg>
+            <h3>Cascos</h3>
+            <div class="mini-row">
+              <input type="number" class="f-qty" min="1" step="1" value="1" inputmode="numeric" aria-label="Cantidad de Cascos" />
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </div>
+
+          <div class="mini" data-product="Calzado industrial">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M14 12h12v22l22 6a6 6 0 0 1 4 6v4H14V12Z" fill="#23262b"/><path d="M14 40h38v10H14z" fill="#c8102e"/><path d="M20 20h6M20 27h6" stroke="#f4f4f2" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Calzado industrial</h3>
+            <div class="mini-row">
+              <input type="number" class="f-qty" min="1" step="1" value="1" inputmode="numeric" aria-label="Cantidad de Calzado industrial" />
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </div>
+
+          <div class="mini" data-product="Respiradores">
+            <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M14 20c6-5 12-7 18-7s12 2 18 7l-3 22a10 10 0 0 1-10 9h-10a10 10 0 0 1-10-9l-3-22Z" fill="#c8102e"/><circle cx="32" cy="34" r="7" fill="#23262b"/><circle cx="32" cy="34" r="3" fill="#f4f4f2"/><path d="M14 22 4 16M50 22l10-6" stroke="#23262b" stroke-width="3" stroke-linecap="round"/></svg>
+            <h3>Respiradores</h3>
+            <div class="mini-row">
+              <input type="number" class="f-qty" min="1" step="1" value="1" inputmode="numeric" aria-label="Cantidad de Respiradores" />
+              <button type="button" class="btn-add">Agregar a la cotización</button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto">
+        <div class="contact-box">
+          <h2>¿Prefieres escribirnos directo?</h2>
+          <p>Correo de ventas:<br /><a href="mailto:ventas@confeccionesfuentes.com">ventas@confeccionesfuentes.com</a></p>
+          <p>Visítanos en:<br /><a class="site" href="https://confeccionesfuentes.com">confeccionesfuentes.com</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2025 Confecciones Fuentes</footer>
+
+    <!-- Barra inferior: acceso a la cotización -->
+    <div class="quote-bar">
+      <button type="button" id="quoteBarBtn">Mi cotización<span class="count" id="barCount">0</span></button>
+    </div>
+
+    <!-- Aviso de agregado -->
+    <div class="toast" id="toast" role="status" aria-live="polite">Agregado a tu cotización</div>
+
+    <!-- Panel de cotización -->
+    <div class="overlay" id="overlay">
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+        <div class="sheet-head">
+          <h2 id="sheetTitle">Mi cotización</h2>
+          <button type="button" class="btn-close" id="btnClose" aria-label="Cerrar">✕</button>
+        </div>
+        <div id="linesWrap"></div>
+        <div class="field">
+          <label for="fNombre">Nombre o empresa (opcional)</label>
+          <input id="fNombre" type="text" autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="fNotas">Notas (opcional)</label>
+          <textarea id="fNotas"></textarea>
+        </div>
+        <button type="button" class="btn-whatsapp" id="btnWhatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.25 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.22-.08-.39-.12-.55.13-.16.24-.63.8-.77.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.68.31-.24.25-.93.91-.93 2.22 0 1.31.95 2.57 1.09 2.75.13.18 1.88 2.87 4.55 4.02.64.28 1.13.44 1.52.57.64.2 1.22.17 1.68.1.51-.08 1.56-.64 1.9-1.27.35-.64.35-1.18.25-1.3-.1-.11-.23-.18-.48-.3Z"/></svg>
+          Enviar cotización por WhatsApp
+        </button>
+        <div class="ready-box" id="readyBox">
+          <h3>Tu cotización está lista</h3>
+          <textarea id="readyText" readonly></textarea>
+          <div class="ready-actions">
+            <button type="button" class="btn-copy" id="btnCopy">Copiar mensaje</button>
+            <a class="btn-mail" id="btnMail" href="#">Enviar por correo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const WHATSAPP_NUMERO = "";
+
+      var STORAGE_KEY = "cf_cotizacion_v1";
+      var quote = [];
+      try {
+        var saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) { quote = JSON.parse(saved) || []; }
+      } catch (e) { quote = []; }
+
+      var barCount = document.getElementById("barCount");
+      var headCount = document.getElementById("headCount");
+      var quoteBarBtn = document.getElementById("quoteBarBtn");
+      var overlay = document.getElementById("overlay");
+      var linesWrap = document.getElementById("linesWrap");
+      var toast = document.getElementById("toast");
+      var readyBox = document.getElementById("readyBox");
+      var readyText = document.getElementById("readyText");
+      var btnMail = document.getElementById("btnMail");
+      var toastTimer = null;
+
+      function saveQuote() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(quote)); } catch (e) {}
+      }
+
+      function totalItems() {
+        var n = 0;
+        for (var i = 0; i < quote.length; i++) { n += quote[i].qty; }
+        return n;
+      }
+
+      function updateCounts(pulse) {
+        var n = totalItems();
+        barCount.textContent = n;
+        headCount.textContent = n;
+        if (pulse) {
+          quoteBarBtn.classList.remove("pulse");
+          void quoteBarBtn.offsetWidth;
+          quoteBarBtn.classList.add("pulse");
+        }
+      }
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("show");
+        if (toastTimer) { clearTimeout(toastTimer); }
+        toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 2200);
+      }
+
+      function addLine(product, color, talla, qty) {
+        qty = parseInt(qty, 10);
+        if (isNaN(qty) || qty < 1) { qty = 1; }
+        talla = (talla || "").trim();
+        color = (color || "").trim();
+        for (var i = 0; i < quote.length; i++) {
+          if (quote[i].product === product && quote[i].color === color && quote[i].talla === talla) {
+            quote[i].qty += qty;
+            saveQuote(); updateCounts(true); renderLines();
+            showToast("Agregado a tu cotización");
+            return;
+          }
+        }
+        quote.push({ product: product, color: color, talla: talla, qty: qty });
+        saveQuote(); updateCounts(true); renderLines();
+        showToast("Agregado a tu cotización");
+      }
+
+      function lineMeta(item) {
+        var parts = [];
+        if (item.color) { parts.push("Color: " + item.color); }
+        if (item.talla) { parts.push("Talla: " + item.talla); }
+        parts.push("Cantidad: " + item.qty);
+        return parts.join(" · ");
+      }
+
+      function renderLines() {
+        linesWrap.innerHTML = "";
+        if (!quote.length) {
+          var p = document.createElement("p");
+          p.className = "empty-note";
+          p.textContent = "Tu cotización está vacía. Agrega productos del catálogo y aparecerán aquí.";
+          linesWrap.appendChild(p);
+          return;
+        }
+        quote.forEach(function (item, idx) {
+          var row = document.createElement("div");
+          row.className = "line-item";
+          var main = document.createElement("div");
+          main.className = "li-main";
+          var name = document.createElement("div");
+          name.className = "li-name";
+          name.textContent = item.product;
+          var meta = document.createElement("div");
+          meta.className = "li-meta";
+          meta.textContent = lineMeta(item);
+          main.appendChild(name);
+          main.appendChild(meta);
+          var rm = document.createElement("button");
+          rm.type = "button";
+          rm.className = "btn-remove";
+          rm.textContent = "Quitar";
+          rm.setAttribute("aria-label", "Quitar " + item.product + " de la cotización");
+          rm.addEventListener("click", function () {
+            quote.splice(idx, 1);
+            saveQuote(); updateCounts(false); renderLines();
+            readyBox.classList.remove("show");
+          });
+          row.appendChild(main);
+          row.appendChild(rm);
+          linesWrap.appendChild(row);
+        });
+      }
+
+      function buildMessage() {
+        var lines = ["Hola Confecciones Fuentes, quiero cotizar:"];
+        quote.forEach(function (item) {
+          var s = "• " + item.product;
+          if (item.color) { s += " — Color: " + item.color; }
+          if (item.talla) { s += " — Talla: " + item.talla; }
+          s += " — Cantidad: " + item.qty;
+          lines.push(s);
+        });
+        var nombre = document.getElementById("fNombre").value.trim();
+        var notas = document.getElementById("fNotas").value.trim();
+        if (nombre) { lines.push("Nombre/Empresa: " + nombre); }
+        if (notas) { lines.push("Notas: " + notas); }
+        lines.push("¡Gracias!");
+        return lines.join("\n");
+      }
+
+      function openSheet() {
+        renderLines();
+        overlay.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+      function closeSheet() {
+        overlay.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      document.getElementById("quoteBarBtn").addEventListener("click", openSheet);
+      document.getElementById("headQuoteBtn").addEventListener("click", openSheet);
+      document.getElementById("btnClose").addEventListener("click", closeSheet);
+      overlay.addEventListener("click", function (e) { if (e.target === overlay) { closeSheet(); } });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closeSheet(); } });
+
+      document.getElementById("btnWhatsapp").addEventListener("click", function () {
+        if (!quote.length) {
+          showToast("Agrega al menos un producto a tu cotización");
+          return;
+        }
+        var msg = buildMessage();
+        if (WHATSAPP_NUMERO) {
+          window.open("https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(msg), "_blank");
+        } else {
+          readyText.value = msg;
+          btnMail.href = "mailto:ventas@confeccionesfuentes.com?subject=" +
+            encodeURIComponent("Cotización — Confecciones Fuentes") +
+            "&body=" + encodeURIComponent(msg);
+          readyBox.classList.add("show");
+          readyBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      });
+
+      document.getElementById("btnCopy").addEventListener("click", function () {
+        var done = function () { showToast("Mensaje copiado"); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(readyText.value).then(done, function () {
+            readyText.select();
+            try { document.execCommand("copy"); } catch (e) {}
+            done();
+          });
+        } else {
+          readyText.select();
+          try { document.execCommand("copy"); } catch (e) {}
+          done();
+        }
+      });
+
+      /* ---------- Frente / Espalda ---------- */
+      function setView(photo, view) {
+        var img = photo.querySelector("img");
+        if (!img || !img.getAttribute("data-front")) { return; }
+        var src = view === "back" ? img.getAttribute("data-back") : img.getAttribute("data-front");
+        var alt = view === "back" ? img.getAttribute("data-alt-back") : img.getAttribute("data-alt-front");
+        img.src = src;
+        if (alt) { img.alt = alt; }
+        var label = photo.querySelector(".view-label");
+        if (label) { label.textContent = view === "back" ? "Espalda" : "Frente"; }
+        var btns = photo.querySelectorAll(".view-toggle button");
+        btns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-view") === view); });
+        img.setAttribute("data-current-view", view);
+      }
+      document.querySelectorAll(".photo").forEach(function (photo) {
+        var img = photo.querySelector("img");
+        if (!img || !img.getAttribute("data-front")) { return; }
+        img.setAttribute("data-current-view", "front");
+        photo.querySelectorAll(".view-toggle button").forEach(function (b) {
+          b.addEventListener("click", function () { setView(photo, b.getAttribute("data-view")); });
+        });
+        img.addEventListener("click", function () {
+          var cur = img.getAttribute("data-current-view") || "front";
+          setView(photo, cur === "front" ? "back" : "front");
+        });
+      });
+
+      /* ---------- Overol: cambio de color cambia las fotos ---------- */
+      var overolImgs = {
+        "Azul marino": {
+          front: "assets/overol_marino_frente.jpg",
+          back: "assets/overol_marino_espalda.jpg",
+          altFront: "Overol industrial azul marino, vista de frente",
+          altBack: "Overol industrial azul marino, vista de espalda"
+        },
+        "Naranja": {
+          front: "assets/overol_naranja_frente.jpg",
+          back: "assets/overol_naranja_espalda.jpg",
+          altFront: "Overol industrial naranja, vista de frente",
+          altBack: "Overol industrial naranja, vista de espalda"
+        }
+      };
+      var overolSelect = document.getElementById("color-overol");
+      overolSelect.addEventListener("change", function () {
+        var card = document.getElementById("card-overol");
+        var img = card.querySelector(".photo img");
+        var data = overolImgs[overolSelect.value];
+        if (!data) { return; }
+        img.setAttribute("data-front", data.front);
+        img.setAttribute("data-back", data.back);
+        img.setAttribute("data-alt-front", data.altFront);
+        img.setAttribute("data-alt-back", data.altBack);
+        setView(card.querySelector(".photo"), img.getAttribute("data-current-view") || "front");
+      });
+
+      /* ---------- Botones "Agregar a la cotización" ---------- */
+      document.querySelectorAll(".btn-add").forEach(function (btn) {
+        if (btn.id === "btnServicio") { return; }
+        btn.addEventListener("click", function () {
+          var holder = btn.closest("[data-product]");
+          if (!holder) { return; }
+          var product = holder.getAttribute("data-product");
+          var color = "";
+          if (btn.getAttribute("data-color")) { color = btn.getAttribute("data-color"); }
+          if (btn.getAttribute("data-color-select")) {
+            var sel = document.getElementById(btn.getAttribute("data-color-select"));
+            if (sel) { color = sel.value; }
+          }
+          var tallaEl = holder.querySelector(".f-talla");
+          var qtyEl = holder.querySelector(".f-qty");
+          addLine(product, color, tallaEl ? tallaEl.value : "", qtyEl ? qtyEl.value : 1);
+          btn.classList.add("added");
+          var original = btn.textContent;
+          btn.textContent = "Agregado ✓";
+          setTimeout(function () { btn.classList.remove("added"); btn.textContent = original; }, 1600);
+        });
+      });
+
+      /* ---------- Servicio de bordado ---------- */
+      document.getElementById("btnServicio").addEventListener("click", function () {
+        addLine("Personalización / bordado", "", "", 1);
+      });
+
+      updateCounts(false);
+      renderLines();
+    </script>
+  </body>
+</html>
